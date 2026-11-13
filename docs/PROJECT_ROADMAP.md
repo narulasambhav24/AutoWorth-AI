@@ -88,6 +88,14 @@ Completed with canonical preprocessing in `ml/notebooks/06_canonical_baseline_ev
 - Cross-validation
 - Select final model
 
+Status: COMPLETE
+
+Completed with grouped validation in `ml/notebooks/07_model_improvement.ipynb`:
+- Compared direct-price and `log1p` target strategies
+- Ran grouped cross-validation and a compact Random Forest hyperparameter search
+- Selected the untuned 150-tree Random Forest by like-for-like three-fold grouped CV MAE
+- Saved the final embedded-preprocessing model artifact
+
 ## Milestone 8 — Prediction Backend
 - Build prediction service/API
 - Load trained model
