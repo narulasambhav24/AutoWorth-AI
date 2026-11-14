@@ -102,6 +102,14 @@ Completed with grouped validation in `ml/notebooks/07_model_improvement.ipynb`:
 - Validate input
 - Return predicted used-car price
 
+Status: COMPLETE
+
+Completed with FastAPI:
+- Added `/health` and `/predict` endpoints
+- Added Pydantic request and response validation
+- Loaded the saved final pipeline without duplicating preprocessing
+- Added automated API tests
+
 ## Milestone 9 — Frontend
 - Build AutoWorth-AI interface
 - Car details form
