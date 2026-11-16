@@ -6,6 +6,8 @@ Milestone 7 preserves the grouped holdout design from Milestone 6. Canonical ful
 
 All cross-validation fits use `build_preprocessor` inside the estimator pipeline. Consequently, brand normalization, imputation, scaling, and one-hot encoding are fitted or applied only inside their relevant training fold.
 
+MAE, MSE, RMSE, and R² are reported for evaluation. MAE is the predeclared model-selection metric because it expresses average error directly in rupees; MSE is included for complete regression-metric coverage and gives additional weight to large errors.
+
 ## Experiments
 
 Five-fold grouped-CV baselines found direct-price Random Forest to be best: MAE 102,479.75, compared with 105,106.45 for Extra Trees and 185,365.40 for Ridge.
